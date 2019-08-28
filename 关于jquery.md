@@ -1,4 +1,7 @@
 
+参考：
+https://www.runoob.com/jquery/jquery-selectors.html
+
 页面中元素的 id 应该是唯一的，所以您要在页面中选取唯一的元素需要通过 #id 选择器。
 如下的一个html页面，包含了一个关于button.click的事件响应，该事件响应函数隐藏了id=test的tag，但是html中包含了两个id==test的tag，点击按钮后，只有第一个元素被隐藏。
 <!DOCTYPE html>
